@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="theme-color" content="#087f5b"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icon-192.svg">
+<link rel="stylesheet" href="/style.css"><title>WA Connect</title>
+</head>
+<body>
+<div id="login" class="login-wrap">
+  <div class="brand-mark">W</div><h1>WA Connect</h1><p>Votre espace de messagerie</p>
+  <form id="loginForm"><input id="password" type="password" placeholder="Mot de passe administrateur" required autocomplete="current-password"><button>Se connecter</button></form>
+  <small id="loginError"></small>
+</div>
+<div id="app" class="app hidden">
+  <header><div class="brand"><span class="brand-mark small">W</span><div><b>WA Connect</b><small id="subtitle">Messagerie personnelle</small></div></div><button id="logout" class="ghost">Quitter</button></header>
+  <div id="prototypeNotice" class="notice"><b>Compte WhatsApp non connecté</b><br>Les messages de test sont locaux. Connecte ton deuxième compte WhatsApp pour recevoir et envoyer de vrais messages.</div>
+  <div id="actionNotice" class="action-notice hidden" role="status"></div>
+  <section class="connection-card">
+    <div class="connection-top"><div><b>Connexion WhatsApp</b><small>Compte personnel via appareil lié</small></div><span id="waState" class="wa-state">WhatsApp non connecté</span></div>
+    <div class="connection-actions">
+      <button id="connectWhatsApp">Connecter WhatsApp</button>
+      <button id="disconnectWhatsApp" class="ghost hidden">Déconnecter</button>
+    </div>
+    <div id="qrWrap" class="qr-wrap hidden"><img id="qrImage" alt="QR code de connexion WhatsApp"><p id="qrHelp"></p></div>
+  </section>
+  <main>
+    <aside><div class="section-title">Conversations</div><div id="conversations" class="conversation-list"><p class="muted">Aucune conversation.</p></div><button id="demo" class="secondary">＋ Ajouter un message test</button></aside>
+    <section class="chat"><div id="empty" class="empty">Sélectionnez une conversation</div>
+      <div id="chatPanel" class="hidden chat-panel"><div class="chat-head" id="chatName"></div><div id="messages" class="messages"></div>
+      <form id="sendForm" class="composer"><input id="messageInput" placeholder="Écrire un message…" maxlength="4000" required><button id="sendButton">Envoyer</button></form></div>
+    </section>
+  </main>
+</div>
+<script src="/app.js"></script>
+</body></html>

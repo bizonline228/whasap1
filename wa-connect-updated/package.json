@@ -1,0 +1,23 @@
+{
+  "name": "wa-connect-pwa",
+  "version": "1.1.0",
+  "private": true,
+  "description": "PWA mono-utilisateur de messagerie avec intégration WhatsApp Web non officielle via Baileys",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0",
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "pino": "^9.6.0",
+    "qrcode": "^1.5.4"
+  }
+}
